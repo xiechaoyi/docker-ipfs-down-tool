@@ -1,0 +1,24 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+	<PropertyGroup>
+		<PackageId>ipfs</PackageId>
+		<TargetFramework>net8.0</TargetFramework>
+		<AssemblyName>ipfs</AssemblyName>
+		<TrimMode>Link</TrimMode>
+		<InvariantGlobalization>true</InvariantGlobalization>
+		<OutputType>Exe</OutputType>
+		<PublishTrimmed>false</PublishTrimmed>
+		<PublishReadyToRun>true</PublishReadyToRun>
+		<PublishSingleFile>false</PublishSingleFile>
+		<PreserveCompilationContext>true</PreserveCompilationContext>
+	</PropertyGroup>
+	<PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|AnyCPU'">
+		<DebugType>embedded</DebugType>
+	</PropertyGroup>
+	<PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|AnyCPU'">
+		<DebugType>embedded</DebugType>
+		<Optimize>True</Optimize>
+	</PropertyGroup>
+	<ItemGroup>
+		<PackageReference Include="Wlniao.Mini" Version="1.2.2" />
+	</ItemGroup>
+</Project>
